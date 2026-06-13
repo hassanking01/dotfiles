@@ -1,0 +1,39 @@
+2026/06/12-22:03:42.653 df8 Reusing MANIFEST /home/hassan/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/06/12-22:03:42.653 df8 Recovering log #35
+2026/06/12-22:03:42.659 df8 Reusing old log /home/hassan/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/000035.log 
+2026/06/13-00:00:06.263 dfa Level-0 table #41: started
+2026/06/13-00:00:06.273 dfa Level-0 table #41: 1411148 bytes OK
+2026/06/13-00:00:06.277 dfa Delete type=0 #35
+2026/06/13-00:00:14.240 dfa Compacting 1@1 + 1@2 files
+2026/06/13-00:00:14.245 dfa Generated table #42@1: 566 keys, 91065 bytes
+2026/06/13-00:00:14.245 dfa Compacted 1@1 + 1@2 files => 91065 bytes
+2026/06/13-00:00:14.247 dfa compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/13-00:12:25.328 dfa Level-0 table #44: started
+2026/06/13-00:12:25.340 dfa Level-0 table #44: 1110555 bytes OK
+2026/06/13-00:12:25.343 dfa Delete type=2 #38
+2026/06/13-00:12:25.344 dfa Delete type=2 #41
+2026/06/13-00:12:25.344 dfa Delete type=0 #40
+2026/06/13-00:13:36.195 dfa Compacting 1@1 + 1@2 files
+2026/06/13-00:13:36.200 dfa Generated table #45@1: 581 keys, 84776 bytes
+2026/06/13-00:13:36.200 dfa Compacted 1@1 + 1@2 files => 84776 bytes
+2026/06/13-00:13:36.203 dfa compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/13-00:13:36.203 dfa Delete type=2 #44
+2026/06/13-00:13:36.203 dfa Delete type=2 #42
+2026/06/13-00:40:10.120 dfa Level-0 table #47: started
+2026/06/13-00:40:10.138 dfa Level-0 table #47: 1268732 bytes OK
+2026/06/13-00:40:10.142 dfa Delete type=0 #43
+2026/06/13-00:43:37.236 df8 Compacting 1@1 + 1@2 files
+2026/06/13-00:43:37.247 df8 Generated table #48@1: 604 keys, 88239 bytes
+2026/06/13-00:43:37.247 df8 Compacted 1@1 + 1@2 files => 88239 bytes
+2026/06/13-00:43:37.249 df8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/13-00:43:37.250 df8 Delete type=2 #47
+2026/06/13-00:43:37.250 df8 Delete type=2 #45
+2026/06/13-00:56:46.167 dfa Level-0 table #50: started
+2026/06/13-00:56:46.186 dfa Level-0 table #50: 1273548 bytes OK
+2026/06/13-00:56:46.190 dfa Delete type=0 #46
+2026/06/13-00:57:51.380 dfa Compacting 1@1 + 1@2 files
+2026/06/13-00:57:51.386 dfa Generated table #51@1: 626 keys, 82587 bytes
+2026/06/13-00:57:51.386 dfa Compacted 1@1 + 1@2 files => 82587 bytes
+2026/06/13-00:57:51.388 dfa compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/13-00:57:51.388 dfa Delete type=2 #48
+2026/06/13-00:57:51.388 dfa Delete type=2 #50
